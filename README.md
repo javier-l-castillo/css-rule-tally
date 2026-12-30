@@ -1,0 +1,1 @@
+Streams CSS custom property rows from a local SQLite proxy rules database in constant memory and prints summary counts.
